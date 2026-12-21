@@ -77,7 +77,7 @@ For **rough fractures**, we run large numbers of GPU simulations on synthetic se
 
 ## Compressible multiphase and shock-driven flows {#compressible-multiphase}
 
-When a shock wave passes over a bubble or droplet, compressibility, large density contrasts and surface tension all matter at once. We model these **shock-interface interactions** to understand two applications.
+When a shock wave passes over a bubble or droplet, compressibility, large density contrasts and surface tension all matter at once. We model these **shock-interface interactions** to understand two applications. PhD student [Gopalakrishnan Balasubramanian](/people/g-balasubramanian/) works on shock-bubble simulations.
 
 - **Histotripsy** is a non-invasive therapy that uses focused ultrasound pulses to form and collapse clouds of cavitation bubbles that break down targeted tissue. Simulating bubble-shock interaction helps explain how bubble dynamics control the treatment.
 - **Alternative fuels** are injected and burnt in high-speed flows. We study how droplets deform and break up when struck by shocks, which sets how a fuel atomises and mixes.
