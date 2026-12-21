@@ -3,7 +3,7 @@ short: S Brennand
 title: S Brennand
 cml:
 - people
-- phd
+- alumni-phd
 scopus:
 - '57225237474'
 - '57104770100'

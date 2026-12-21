@@ -24,14 +24,18 @@ tab=read.csv(na.strings = "NA", stringsAsFactors = FALSE,quote = '"',strip.white
 id,                      scopus_id,                  orcid,             cml
 "T Mitchell",            "57191284046",              "0000-0001-6618-0532", lead
 "C Leonardi",            "25646377900",              "0000-0001-8596-9125", lead
-"N Di Vaira",            "57215219080",              "0000-0002-1302-4859", postdoc
-"B Hill",                "57215223391",              NA,                    phd
-"S Brennand",            "57225237474,57104770100",  "0000-0003-4121-0218", phd
-"D Sashko",              "57305346800",              "0000-0002-3154-1083", phd
-"I Lenane",              "6506559458",               NA,                    phd
+"D Sashko",              "57305346800",              "0000-0002-3154-1083", postdoc
+"J Abraham",             NA,                         "0000-0002-2988-6824", postdoc
+"N Paraskevas",          NA,                         "0009-0008-2158-8153", phd
+"X Yao",                 NA,                         NA,                    phd
+"E Turner",              NA,                         "0009-0002-0888-1351", phd
+"G Balasubramanian",     NA,                         NA,                    phd
+"N Di Vaira",            "57215219080",              "0000-0002-1302-4859", alumni-postdoc
 "L Laniewski-Wollk",     "56719775800",              "0000-0002-3026-5881", alumni-postdoc
 "R Reisabadi",           "36731631700",              NA,                    alumni-postdoc
 "A Roslin",              "56786451900",              NA,                    alumni-postdoc
+"B Hill",                "57215223391",              NA,                    alumni-phd
+"S Brennand",            "57225237474,57104770100",  "0000-0003-4121-0218", alumni-phd
 "J McCullough",          "57611788200,57192239242",  NA,                    alumni-phd
 "D Wang",                "57200546044",              "0000-0002-2804-4369", alumni-phd
 '))
@@ -40,6 +44,7 @@ scopus_id_map = id_map("scopus_id")
 orcid_map = id_map("orcid")
 
 ids = do.call(c, tab$scopus_id)
+ids = ids[!is.na(ids)]  # members without a Scopus ID yet
 works = NULL
 fn = "cache/works.Rdata"
 

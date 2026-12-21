@@ -1,9 +1,9 @@
 ---
 short: D Sashko
-title: D Sashko
+title: Dmytro Sashko
 cml:
 - people
-- phd
+- postdoc
 scopus: '57305346800'
 orcid: 0000-0002-3154-1083
 interests:
@@ -13,6 +13,6 @@ interests:
 - Multiphysics coupling
 ---
 
-{{< todo >}}TODO: full name, photo (thumbnail.jpg in this folder), short bio, email/links; interests above were derived from publication titles/keywords - please confirm{{< /todo >}}
+{{< todo >}}TODO: photo (thumbnail.jpg in this folder), short bio, email/links; interests above were derived from publication titles/keywords - please confirm{{< /todo >}}
 
 {{< publist >}}

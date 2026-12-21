@@ -4,7 +4,7 @@ title: Nathan Di Vaira
 position: Postdoctoral Researcher
 cml:
 - people
-- postdoc
+- alumni-postdoc
 scopus: '57215219080'
 orcid: 0000-0002-1302-4859
 feature: thumbnail.jpg

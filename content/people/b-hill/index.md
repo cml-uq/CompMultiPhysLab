@@ -3,7 +3,7 @@ short: B Hill
 title: B Hill
 cml:
 - people
-- phd
+- alumni-phd
 scopus: '57215223391'
 orcid: .na.character
 interests:

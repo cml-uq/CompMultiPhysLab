@@ -10,12 +10,6 @@
 10.1007/s40571-015-0035-x                X  # 2016-04-01 C Leonardi, J McCullough, B Jones, J Williams -- Electromagnetic excitation of particle suspensions in hydraulic fractures using a coupled lattice Boltzmann-discrete element model
 10.1007/s40571-015-0038-7                X  # 2016-04-01 D Holmes, J Williams, P Tilke, C Leonardi -- Characterizing flow in oil reservoir rock using SPH: absolute permeability
 10.1007/s40571-016-0107-6                X  # 2016-04-01 C Leonardi -- Foreword: Special issue on particle methods for the oil and gas industry
-10.1016/0020-7519(94)00200-8             _  # 1995-01-01 L Le Jambre, J Gill, I Lenane, E Lacey -- Characterisation of an avermectin resistant strain of Australian Haemonchus contortus
-10.1016/S0020-7519(01)00174-6            _  # 2001-05-17 E Barnes, R Dobson, P Stein, L Le Jambre, I Lenane -- Selection of different genotype larvae and adult worms for anthelmintic resistance by persistent and short-acting avermectin/milbemycins
-10.1016/S0020-7519(99)00074-0            _  # 1999-07-01 L Le Jambre, R J. Dobson, I Lenane, E Barnes -- Selection for anthelmintic resistance by macrocyclic lactones in Haemonchus contortus
-10.1016/S0020-7519(99)00157-5            _  # 1999-12-01 L Le Jambre, I Lenane, A Wardrop -- A hybridisation technique to identify anthelmintic resistance genes in Haemonchus
-10.1016/S0020-7519(99)00172-1            _  # 2000-01-01 L Le Jambre, J Gill, I Lenane, P Baker -- Inheritance of avermectin resistance in Haemonchus contortus
-10.1016/S0165-2427(01)00246-X            _  # 2001-05-10 R Clarke, A Burn, I Lenane, R Windon, K Beh -- Molecular analysis and nematode resistance association of a polymorphism at the 5′ end of the sheep IgE gene
 10.1016/j.applthermaleng.2023.121944     X  # 2024-02-15 J Mojumder, T Mitchell, S Aminossadati, C Leonardi -- Numerical investigation of the effect of nanoparticle aggregation on the performance of concentrated photovoltaic-solar thermal collectors with spectral filtering
 10.1016/j.asoc.2017.04.017               _  # 2017-09-01 G Venturelli, E Benini, L Laniewski-Wollk -- A Kriging-assisted multiobjective evolutionary algorithm
 10.1016/j.asoc.2018.04.028               _  # 2018-10-01 K Przysowa, L Laniewski-Wollk, J Rokicki -- Shape optimisation method based on the surrogate models in the parallel asynchronous environment
@@ -88,7 +82,6 @@
 10.1038/s41598-022-21923-9               _  # 2022-12-01 S Lo, J McCullough, P Coveney -- Parametric analysis of an efficient boundary condition to control outlet flow rates in large arterial networks
 10.1038/s41598-023-48776-0               _  # 2023-12-01 J McCullough, P Coveney -- High resolution simulation of basilar artery infarct and flow within the circle of Willis
 10.1038/s41598-024-61708-w               _  # 2024-12-01 J McCullough, P Coveney -- Uncertainty quantification of the lattice Boltzmann method focussing on studies of human-scale vascular blood flow
-10.1046/j.1365-2052.2002.00829.x         _  # 2002-04-22 K Beh, D Hulme, M Callaghan, Z Leish, I Lenane, R Windon, J Maddox -- A genome scan for quantitative trait loci affecting resistance to Trichostrongylus colubriformis in sheep
 10.1061/(ASCE)AS.1943-5525.0001157       _  # 2020-07-01 K Marchlewski, L Laniewski-Wollk, S Kubacki -- Aerodynamic Shape Optimization of a Gas Turbine Engine Air-Delivery Duct
 10.1063/5.0011456                        X  # 2020-06-01 T Mitchell, C Leonardi -- Development of closure relations for the motion of Taylor bubbles in vertical and inclined annular pipes using high-fidelity numerical modeling
 10.1063/5.0038171                        X  # 2021-03-01 T Mitchell, M Majidi, M Rahimian, C Leonardi -- Computational modeling of three-dimensional thermocapillary flow of recalcitrant bubbles using a coupled lattice Boltzmann-finite difference method
@@ -96,7 +89,6 @@
 10.1063/5.0192443                        X  # 2024-03-01 U Bhardwaj, B Ray, D Das, T Mitchell, A Das, C Leonardi -- Contextual existence of an optimum through-plane orientation and aspect ratio of a fiber-segment in fibrous air filters
 10.1063/5.0227299                        X  # 2024-10-01 R Okajima, T Mitchell, C Leonardi, S Smart -- Hydrodynamics of molten media bubble columns for hydrogen production through methane pyrolysis
 10.1063/5.0301808                        X  # 2026-01-14 M Bedrunka, D Reith, H Foysi, L Laniewski-Wollk, T Mitchell -- Reduction of outflow boundary influence on aerodynamic performance using neural networks
-10.1071/EA05185                          _  # 2006-03-13 R Drinkwater, Y Li, I Lenane, G Davis, R Shorthose, B Harrison, K Richardson, D Ferguson, R Stevenson, J Renaud, I Loxton, R Hawken, M Thomas, S Newman, D Hetzel, W Barendse -- Detecting quantitative trait loci affecting beef tenderness on bovine chromosome 7 near calpastatin and lysyl oxidase
 10.1080/01457632.2018.1428989            X  # 2019-02-25 A Kamyar, S Aminossadati, C Leonardi -- Thermo-Hydrodynamics of a Helical Coil Heat Exchanger Operated with a Phase-Change Ice Slurry as a Refrigerant
 10.1080/12269328.2013.806047             _  # 2013-07-08 A Kaffash, R Reisabadi -- Borehole stability evaluation in overbalanced and underbalanced drilling: Based on 3D failure criteria
 10.1080/14749009.2015.1117238            X  # 2016-03-11 J Butler, C Leonardi -- Improvement of squeezing ground prediction and monitoring capabilities for Mount Isa Mines Northern 3500 orebody
@@ -109,8 +101,6 @@
 10.1108/02644401211227635                _  # 2012-06-08 C Leonardi, D Owen, Y Feng -- Simulation of fines migration using a non-Newtonian lattice Boltzmann-discrete element model: Part II: 3D extension and applications
 10.1109/APSAR.2015.7306290               _  # 2015-10-23 M Garthwaite, S Brennand, S Saunders, S Ampana, M Parks -- Pre- and post-eruptive deformation at the Rabaul Caldera, Papua New Guinea modelled using PALSAR time series
 10.1109/OFSIS.2017.13                    X  # 2017-07-18 B Masum, S Aminossadati, C Leonardi, M Amanzadeh -- Mathematical Modelling of Gas Flow in a Hollow Core Optical Fibre
-10.1111/j.1574-6968.2007.00987.x         _  # 2008-01-01 I Lenane, N Bagnall, P Josh, R Pearson, R Akhurst, A Kotze -- A pair of adjacent genes, cry5Ad and orf2-5Ad, encode the typical N- and C-terminal regions of a Cry5Aδ-endotoxin as two separate proteins in Bacillus thuringiensis strain L366
-10.1137/050646032                        _  # 2007-01-01 K Burrage, I Lenane, G Lythe -- Numerical methods for second-order stochastic differential equations
 10.1155/ina/6039587                      X  # 2024-01-01 S Sadeghi, S Aminossadati, C Leonardi -- Comprehensive Computational Study on the Influences of Particle Size and Relative Humidity on Aerosol/Droplet Transmission in a Ventilated Room Under Stationary and Dynamic Conditions
 10.1177/10943420221107880                _  # 2023-03-01 M Kronbichler, D Sashko, P Munch -- Enhancing data locality of the conjugate gradient method for high-order matrix-free finite-element implementations
 10.1201/noe0415444019-c57                _  # 2007-01-01 D Owen, Y Feng, M Labao, C Leonardi, S Zhao, J Yu -- Simulation of multi-fracturing rock media including fluid/structure coupling

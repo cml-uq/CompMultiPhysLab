@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-21: People update
+
+- **Postdocs**: D. Sashko (from PhD) and J.D. Abraham (new).
+- **PhD students**: N. Paraskevas, X. Yao, E. Turner and G. Balasubramanian (all new).
+- **Alumni**: N. Di Vaira (postdoc), B. Hill and S. Brennand (PhD).
+- **Removed**: I. Lenane's profile, and the 10 unrelated biology papers that his Scopus ID had pulled in. The publications role table in `auto/get.doi.R` now skips members without a Scopus ID.
+
 ## 2026-12-21: Fewer student enquiries, two new research themes
 
 - **Opportunities** (was Join Us): lists advertised positions only, says unadvertised enquiries can't be answered, and links to UQ's PhD and scholarship pages. The email checklist, the "we welcome enquiries" lines and the student invitations on the homepage, Contact and Research pages are gone. The homepage's closing panel is now about research collaboration.
