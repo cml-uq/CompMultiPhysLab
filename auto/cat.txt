@@ -11,6 +11,11 @@
 10.1007/s40571-015-0038-7                X  # 2016-04-01 D Holmes, J Williams, P Tilke, C Leonardi -- Characterizing flow in oil reservoir rock using SPH: absolute permeability
 10.1007/s40571-016-0107-6                X  # 2016-04-01 C Leonardi -- Foreword: Special issue on particle methods for the oil and gas industry
 10.1016/0020-7519(94)00200-8             _  # 1995-01-01 L Le Jambre, J Gill, I Lenane, E Lacey -- Characterisation of an avermectin resistant strain of Australian Haemonchus contortus
+10.1016/S0020-7519(01)00174-6            _  # 2001-05-17 E Barnes, R Dobson, P Stein, L Le Jambre, I Lenane -- Selection of different genotype larvae and adult worms for anthelmintic resistance by persistent and short-acting avermectin/milbemycins
+10.1016/S0020-7519(99)00074-0            _  # 1999-07-01 L Le Jambre, R J. Dobson, I Lenane, E Barnes -- Selection for anthelmintic resistance by macrocyclic lactones in Haemonchus contortus
+10.1016/S0020-7519(99)00157-5            _  # 1999-12-01 L Le Jambre, I Lenane, A Wardrop -- A hybridisation technique to identify anthelmintic resistance genes in Haemonchus
+10.1016/S0020-7519(99)00172-1            _  # 2000-01-01 L Le Jambre, J Gill, I Lenane, P Baker -- Inheritance of avermectin resistance in Haemonchus contortus
+10.1016/S0165-2427(01)00246-X            _  # 2001-05-10 R Clarke, A Burn, I Lenane, R Windon, K Beh -- Molecular analysis and nematode resistance association of a polymorphism at the 5′ end of the sheep IgE gene
 10.1016/j.applthermaleng.2023.121944     X  # 2024-02-15 J Mojumder, T Mitchell, S Aminossadati, C Leonardi -- Numerical investigation of the effect of nanoparticle aggregation on the performance of concentrated photovoltaic-solar thermal collectors with spectral filtering
 10.1016/j.asoc.2017.04.017               _  # 2017-09-01 G Venturelli, E Benini, L Laniewski-Wollk -- A Kriging-assisted multiobjective evolutionary algorithm
 10.1016/j.asoc.2018.04.028               _  # 2018-10-01 K Przysowa, L Laniewski-Wollk, J Rokicki -- Shape optimisation method based on the surrogate models in the parallel asynchronous environment
@@ -28,6 +33,7 @@
 10.1016/j.coal.2015.08.003               _  # 2015-11-01 A Roslin, J Esterle -- Electrofacies analysis using high-resolution wireline geophysical data as a proxy for inertinite-rich coal distribution in Late Permian Coal Seams, Bowen Basin
 10.1016/j.coal.2021.103689               X  # 2021-06-01 D Wang, Z You, R Johnson, L Wu, P Bedrikovetsky, S Aminossadati, C Leonardi -- Numerical investigation of the effects of proppant embedment on fracture permeability and well production in Queensland coal seam gas reservoirs
 10.1016/j.compbiomed.2024.109019         X  # 2024-09-01 J Abraham, S Shavik, T Mitchell, L Lee, B Ray, C Leonardi -- Computational investigation of the role of ventricular remodelling in HFpEF: The key to phenotype dissection
+10.1016/j.compgeo.2026.108751            X  # 2026-11-03 E Turner, T Mitchell, I Onederra, C Leonardi -- Finite difference modelling of wave propagation in fractured media with imperfect contact interface conditions
 10.1016/j.cpc.2022.108548                _  # 2023-01-01 I Zacharoudiou, J McCullough, P Coveney -- Development and performance of a HemeLB GPU code for human-scale blood flow simulation
 10.1016/j.ejpe.2016.01.002               _  # 2017-03-01 M Parvazdavani, S Abbasi, R Reisabadi -- Experimental study of gas–oil relative permeability curves at immiscible/near miscible gas injection in highly naturally fractured reservoir
 10.1016/j.enbuild.2022.112297            X  # 2022-09-15 J Mojumder, S Aminossadati, C Leonardi -- Comparative performance analysis of a SF-CPV/T collector under Australian climatic conditions using CFD and radiation modelling techniques
@@ -55,6 +61,7 @@
 10.1016/j.jngse.2017.04.016              _  # 2017-01-01 I Rahimzadeh Kivi, R Reisabadi, M Saemi, Z Zamani -- An intelligent approach to brittleness index estimation in gas shale reservoirs: A case study from a western Iranian basin
 10.1016/j.jngse.2020.103280              _  # 2020-05-01 R Reisabadi, M Haghighi, M Sayyafzadeh, A Khaksar -- Effect of matrix shrinkage on wellbore stresses in coal seam gas: An example from Bowen Basin, east Australia
 10.1016/j.jnnfm.2011.02.011              _  # 2011-07-01 C Leonardi, D Owen, Y Feng -- Numerical rheometry of bulk materials using a power law fluid and the lattice Boltzmann method
+10.1016/j.jpowsour.2026.242074           X  # 2026-12-15 N Paraskevas, R Knibbe, C Leonardi, T Rufford, T Mitchell -- Property-dependent representative elementary area of gas diffusion layers for electrochemical devices
 10.1016/j.jrmge.2021.05.003              X  # 2022-04-01 M Masoudian, Z Chen, C Leonardi -- Poroelastic solution of a wellbore in a swelling rock with non-hydrostatic stress field
 10.1016/j.jrmge.2023.11.008              _  # 2024-06-01 D Wang, S Li, R Wang, B Li, Z Pan -- Evaluating the stability and volumetric flowback rate of proppant packs in hydraulic fractures using the lattice Boltzmann-discrete element coupling method
 10.1016/j.measurement.2018.05.106        X  # 2018-10-01 B Masum, S Aminossadati, C Leonardi, M Kizil, M Amanzadeh -- Numerical analysis of gas diffusion in drilled Hollow-Core Photonic Crystal fibres
@@ -70,12 +77,8 @@
 10.1016/j.powtec.2023.118232             _  # 2023-03-01 D Wang, S Li, D Zhang, Z Pan -- Understanding and predicting proppant bedload transport in hydraulic fracture via numerical simulation
 10.1016/j.renene.2023.01.066             X  # 2023-03-01 J Mojumder, S Aminossadati, C Leonardi -- Performance analysis of a concentrated direct absorption solar collector (DASC) with nanofluids using computational fluid dynamics and discrete ordinates radiation modelling (CFD-DORM)
 10.1016/j.renene.2024.120735             X  # 2024-09-01 J Mojumder, S Aminossadati, C Leonardi -- Numerical analysis of a hybrid SF-CPV/T collector using spectral-filter nanofluids suitable for a high operating temperature range
+10.1016/j.surfin.2025.107838             X  # 2025-11-01 U Bhardwaj, N Di Vaira, B Ray, T Mitchell, D Das, A Das, C Leonardi -- Numerical investigation of the filtration performance of a clean fibre-segment using a coupled LBM-DEM approach
 10.1016/j.tust.2025.106500               X  # 2025-07-01 S Sadeghi, S Aminossadati, M Kizil, C Leonardi -- Computational Investigation of shearer movement and drum rotation effects on airflow and methane dispersion in longwalls using integrated dynamic and overset meshing
-10.1016/S0020-7519(01)00174-6            _  # 2001-05-17 E Barnes, R Dobson, P Stein, L Le Jambre, I Lenane -- Selection of different genotype larvae and adult worms for anthelmintic resistance by persistent and short-acting avermectin/milbemycins
-10.1016/S0020-7519(99)00074-0            _  # 1999-07-01 L Le Jambre, R J. Dobson, I Lenane, E Barnes -- Selection for anthelmintic resistance by macrocyclic lactones in Haemonchus contortus
-10.1016/S0020-7519(99)00157-5            _  # 1999-12-01 L Le Jambre, I Lenane, A Wardrop -- A hybridisation technique to identify anthelmintic resistance genes in Haemonchus
-10.1016/S0020-7519(99)00172-1            _  # 2000-01-01 L Le Jambre, J Gill, I Lenane, P Baker -- Inheritance of avermectin resistance in Haemonchus contortus
-10.1016/S0165-2427(01)00246-X            _  # 2001-05-10 R Clarke, A Burn, I Lenane, R Windon, K Beh -- Molecular analysis and nematode resistance association of a polymorphism at the 5′ end of the sheep IgE gene
 10.1017/jfm.2022.166                     X  # 2022-05-25 N Di Vaira, L Laniewski-Wollk, R Johnson, S Aminossadati, C Leonardi -- Influence of particle polydispersity on bulk migration and size segregation in channel flows
 10.1017/jfm.2023.214                     X  # 2023-04-10 N Di Vaira, L Laniewski-Wollk, R Johnson, S Aminossadati, C Leonardi -- Hydrodynamic clogging of micro-particles in planar channels under electrostatic forces
 10.1021/acs.energyfuels.9b01625          _  # 2019-09-19 A Roslin, D Pokrajac, Y Zhou -- Permeability Upscaling Using the Cubic Law Based on the Analysis of Multiresolution Micro Computed Tomography Images of Intermediate Rank Coal
@@ -92,6 +95,7 @@
 10.1063/5.0061694                        X  # 2021-08-01 T Mitchell, M Holzer, C Schwarzmeier, M Bauer, U Rude, C Leonardi -- Stability assessment of the phase-field lattice Boltzmann model and its application to Taylor bubbles in annular piping geometries
 10.1063/5.0192443                        X  # 2024-03-01 U Bhardwaj, B Ray, D Das, T Mitchell, A Das, C Leonardi -- Contextual existence of an optimum through-plane orientation and aspect ratio of a fiber-segment in fibrous air filters
 10.1063/5.0227299                        X  # 2024-10-01 R Okajima, T Mitchell, C Leonardi, S Smart -- Hydrodynamics of molten media bubble columns for hydrogen production through methane pyrolysis
+10.1063/5.0301808                        X  # 2026-01-14 M Bedrunka, D Reith, H Foysi, L Laniewski-Wollk, T Mitchell -- Reduction of outflow boundary influence on aerodynamic performance using neural networks
 10.1071/EA05185                          _  # 2006-03-13 R Drinkwater, Y Li, I Lenane, G Davis, R Shorthose, B Harrison, K Richardson, D Ferguson, R Stevenson, J Renaud, I Loxton, R Hawken, M Thomas, S Newman, D Hetzel, W Barendse -- Detecting quantitative trait loci affecting beef tenderness on bovine chromosome 7 near calpastatin and lysyl oxidase
 10.1080/01457632.2018.1428989            X  # 2019-02-25 A Kamyar, S Aminossadati, C Leonardi -- Thermo-Hydrodynamics of a Helical Coil Heat Exchanger Operated with a Phase-Change Ice Slurry as a Refrigerant
 10.1080/12269328.2013.806047             _  # 2013-07-08 A Kaffash, R Reisabadi -- Borehole stability evaluation in overbalanced and underbalanced drilling: Based on 3D failure criteria
@@ -117,15 +121,15 @@
 10.14264/9d96db0                         X  # 2020-01-01 L Laniewski-Wollk, C Leonardi -- Towards a stochastic model of the permeability of rough fractures
 10.14264/cf18781                         X  # 2020-01-01 B Hill, T Mitchell, C Leonardi -- Lattice Boltzmann modelling of a regularised Kuang-Luo fluid in a carotid artery
 10.14264/d43e050                         X  # 2020-01-01 J Mojumder, S Aminossadati, C Leonardi -- Modelling of selective nanofluids under radiation in a CPV/T collector
+10.15530/AP-URTEC-2021-208342            X  # 2021-01-01 N Di Vaira, L Laniewski-Wollk, R Johnson, S Aminossadati, C Leonardi -- A Novel Methodology for Predicting Micro-Proppant Screenout in Hydraulic Fracturing Treatments
+10.15530/AP-URTEC-2021-208345            X  # 2021-01-01 Y Huang, Z Shi, T Flottmann, D Kuznetsov, V Rudolph, C Leonardi, Z Chen -- Experimental Study of Coal Directional Sorption-Induced Strain Under Different Temperatures
+10.15530/AP-URTEC-2021-208346            X  # 2021-01-01 T Mitchell, R Zhong, R Johnson, C Leonardi -- Numerical Evaluation of Bulk Geomechanical Properties of Fractured Coal with Changing Net Effective Stress Conditions
+10.15530/AP-URTEC-2021-208399            X  # 2021-01-01 R Zhong, C Leonardi, T Mitchell, R Johnson -- Wellbore Stability Analysis of Horizontal Drilling in Bowen and Surat Coal Seam Gas Wells
 10.15530/ap-urtec-2019-198203            X  # 2019-01-01 C Leonardi, T Flottmann, V Pandey, R Johnson -- Quantifying the influence of three dimensionality on hydraulic fracturing in coal seam gas wells
 10.15530/ap-urtec-2019-198239            X  # 2019-01-01 T Mitchell, B Hill, M Firouzi, C Leonardi -- Development and evaluation of multiphase closure models used in the simulation of unconventional wellbore dynamics
 10.15530/ap-urtec-2019-198255            X  # 2019-01-01 N Deisman, T Flottmann, Y Guo, K Hodder, R Chalaturnyk, C Leonardi -- Using 3d printed synthetic rock for systematic evaluation of mechanical properties in coal
 10.15530/ap-urtec-2019-198276            X  # 2019-01-01 Z You, D Wang, N Di Vaira, R Johnson, P Bedrikovetsky, C Leonardi -- Development of predictive models in support of micro-particle injection in naturally fractured reservoirs
 10.15530/ap-urtec-2019-198309            _  # 2019-01-01 R Reisabadi, M Haghighi, A Khaksar -- Stress changes and coal failure analysis in coal seam gas wells accounting for matrix shrinkage: An example from Bowen Basin, East Australia
-10.15530/AP-URTEC-2021-208342            X  # 2021-01-01 N Di Vaira, L Laniewski-Wollk, R Johnson, S Aminossadati, C Leonardi -- A Novel Methodology for Predicting Micro-Proppant Screenout in Hydraulic Fracturing Treatments
-10.15530/AP-URTEC-2021-208345            X  # 2021-01-01 Y Huang, Z Shi, T Flottmann, D Kuznetsov, V Rudolph, C Leonardi, Z Chen -- Experimental Study of Coal Directional Sorption-Induced Strain Under Different Temperatures
-10.15530/AP-URTEC-2021-208346            X  # 2021-01-01 T Mitchell, R Zhong, R Johnson, C Leonardi -- Numerical Evaluation of Bulk Geomechanical Properties of Fractured Coal with Changing Net Effective Stress Conditions
-10.15530/AP-URTEC-2021-208399            X  # 2021-01-01 R Zhong, C Leonardi, T Mitchell, R Johnson -- Wellbore Stability Analysis of Horizontal Drilling in Bowen and Surat Coal Seam Gas Wells
 10.2118/136989-ms                        _  # 2010-01-01 R Reisabadi, S Shadizadeh, B Habibnia -- Mechanical stability analysis of directional wells: A case study in Ahwaz oilfield
 10.2118/136990-ms                        _  # 2010-01-01 S Fallahzadeh, S Shadizadeh, P Pourafshary, R Reisabadi -- Modeling the perforation stress profile for analyzing hydraulic fracture initiation in a cased hole
 10.2118/182458-ms                        X  # 2016-01-01 C Leonardi, W Regulski, J McCullough, D Wang, T Mitchell, B Jones, J Williams -- Characterising the behaviour of hydraulic fracturing fluids via direct numerical simulation
@@ -138,6 +142,8 @@
 10.2118/217348-MS                        X  # 2023-01-01 C Leonardi, N Di Vaira, L Laniewski-Wollk, S Ganpule, T Flottmann -- Computational Analysis of Proppant Transport and Screen-Out in Natural and Induced Fractures
 10.2118/219748-PA                        _  # 2024-07-01 H Pang, D Wang, T Wu, R Wang, X Dai, M Lu, Z Pan -- An Analytical Relative Permeability Model Considering Flow Path Structural Characteristics for Gas-Liquid Two-Phase Flow in Shale Fracture
 10.2118/221863-MS                        _  # 2024-01-01 H Liu, J Zhang, G Luan, S Feng, Z Chen, D Wang -- An Experimental Method for Obtaining Optimal Proppant Packing Ratios for Micro-Sized Proppant Placement in Unconventional Reservoirs
+10.26021/16809                           X  # 2026-12-07 X Yao, D Sashko, C Leonardi, T Mitchell -- A Phase-Field Lattice Boltzmann Framework with Adaptive Mesh Refinement for High-Density-Ratio Gas-Liquid Flows
+10.26021/16952                           X  # 2026-12-09 N Paraskevas, R Knibbe, C Leonardi, T Rufford, T Mitchell -- Benchmarking Pressure-Controlled Capillary Entry in a Phase-Field Lattice Boltzmann Model with Application to a Woven Gas Diffusion Layer
 10.3233/978-1-61499-619-4-229            _  # 2016-01-01 E Benini, G Venturelli, L Laniewski-Wollk -- Comparison between pure and surrogateassisted evolutionary algorithms for multiobjective optimization
 10.3997/2214-4609.201901423              _  # 2019-06-03 A Roslin, Y Zhou, D Pokrajac -- Characterization of dual porosity system in suthern Qinshui basin coal with micro-CT and nano-scale SEM technology
 10.3997/2214-4609.202054014              _  # 2020-01-01 I Churochkin, P Kharitontseva, A Roslin -- Well log clustering as a tool for rock typing of carbonate reservoir

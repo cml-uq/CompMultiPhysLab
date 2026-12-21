@@ -29,24 +29,6 @@ home:
       url: /join/
       style: secondary
 
-  # Statistics. `metric` values are computed at build time:
-  #   publications - number of pages tagged `<taxonomy>: publications`
-  #   members      - people tagged `<taxonomy>: people` whose roles do not start
-  #                  with one of `exclude_role_prefixes`
-    # Use `value` instead of `metric` for a fixed value.
-  stats:
-    exclude_role_prefixes:
-    - alumni
-    items:
-    - metric: publications
-      label: Publications
-      url: /publications/
-    - metric: members
-      label: Current members
-      url: /people/
-    - value: "2016"
-      label: Established
-
   about:
     title: About the group
     # Image: an asset path (themes/*/assets/...) or a page resource given as

@@ -38,7 +38,7 @@ One-time setup of the GitHub repository:
 | What | Where |
 |---|---|
 | Site settings, menu | `hugo.yaml` |
-| Homepage text, research cards, stats | `home:` block in `content/_index.md` |
+| Homepage text, research cards | `home:` block in `content/_index.md` |
 | Research, Contact, Join Us pages | `content/{research,contact,join}/index.md` |
 | People | `content/people/<person-id>/index.md` |
 | Publications | `content/doi/<DOI>.md` (mostly generated, see below) |
@@ -106,6 +106,8 @@ Congo ships pre-compiled Tailwind, so Tailwind classes that Congo itself does no
 `auto/get.doi.R` runs weekly (`.github/workflows/update.yml`) and opens a pull request. It:
 - fetches every Scopus publication of the people in its role table and writes `content/doi/<DOI>.md` (these feed the profile pages);
 - writes `auto/cat.txt`, one line per publication. **Mark a line with `X` in the second column to list that paper on the group's Publications page**, then rerun or wait for the next update.
+
+Papers that Scopus doesn't index (for example conference papers in a university repository) can be added by hand: copy an existing `content/doi/` page, leave out the `auto_data`/`auto_content` lines, and add a line with `X` to `auto/cat.txt`. Check new papers against ORCID or Google Scholar now and then.
 
 The script replaces the front matter of any file containing `auto_data: yes` and the body of any file containing `auto_content: yes`; delete those lines from a file you edit by hand. To run it locally, put a Scopus API key in `~/.scopus_token` and run `Rscript auto/get.doi.R` from the repository root. `auto/download.pdf.R` makes the first-page thumbnails in `static/img/doi/`.
 
