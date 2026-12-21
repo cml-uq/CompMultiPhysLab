@@ -1,0 +1,15 @@
+{{/* /publications/: every publication tagged `cml: publications`, grouped by year. */}}
+{{ define "main" }}
+<header>
+  {{- if .Params.showBreadcrumbs | default (.Site.Params.list.showBreadcrumbs | default false) }}
+  {{ partial "breadcrumbs.html" . }}
+  {{- end }}
+  <h1 class="mt-0 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
+</header>
+{{- with .Content }}
+<section class="prose mt-6 max-w-prose dark:prose-invert">{{ . }}</section>
+{{- end }}
+{{- $pages := slice -}}
+{{- with index site.Taxonomies.cml "publications" }}{{ $pages = .Pages }}{{ end -}}
+{{ partial "publications/list.html" (dict "pages" $pages) }}
+{{ end }}

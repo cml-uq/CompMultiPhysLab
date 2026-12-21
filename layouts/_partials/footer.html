@@ -1,0 +1,95 @@
+{{- /*
+  Site footer: affiliation, quick links, external links, dynamic copyright
+  and Congo's appearance switcher.
+  Styles: "SECTION: branding" in assets/css/custom.css.
+*/ -}}
+<footer class="mcf-footer print:hidden">
+  <div class="mcf-footer__grid">
+    <div class="mcf-footer__about">
+      <a class="mcf-footer__brand" href="{{ "" | relLangURL }}">
+        {{ partial "brand/mark.html" (dict "id" "footer" "class" "mcf-footer__mark") }}
+        <span>{{ site.Title }}</span>
+      </a>
+      <p class="mcf-footer__affil">
+        School of Mechanical and Mining Engineering<br />
+        <a href="https://www.uq.edu.au/" target="_blank" rel="noopener noreferrer">The University of Queensland</a>
+      </p>
+      <!-- TODO: add the group's postal/street address (building, campus) if it should appear in the footer. -->
+      <p class="mcf-footer__contact">
+        <a href="mailto:t.mitchell@uq.edu.au">{{ partial "icon.html" "email" }}t.mitchell@uq.edu.au</a>
+      </p>
+    </div>
+
+    <nav class="mcf-footer__col" aria-labelledby="mcf-footer-explore">
+      <h2 id="mcf-footer-explore" class="mcf-footer__heading">Explore</h2>
+      <ul>
+        {{- range .Site.Menus.main }}
+          {{- if .Params.action }}{{ continue }}{{ end }}
+          <li><a href="{{ .URL }}">{{ .Name | markdownify | emojify }}</a></li>
+        {{- end }}
+      </ul>
+    </nav>
+
+    <div class="mcf-footer__col">
+      <h2 class="mcf-footer__heading">Code &amp; updates</h2>
+      <ul>
+        <li>
+          <a href="https://tclb.io" target="_blank" rel="noopener noreferrer"
+            >{{ partial "icon.html" "globe" }}TCLB solver</a
+          >
+        </li>
+        <li>
+          <a href="https://github.com/cml-uq" target="_blank" rel="noopener noreferrer"
+            >{{ partial "icon.html" "github" }}{{ site.Params.shortTitle }} on GitHub</a
+          >
+        </li>
+        <li>
+          <a href="{{ "index.xml" | relLangURL }}" type="application/rss+xml"
+            >{{ partial "icon.html" "rss" }}RSS feed</a
+          >
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="mcf-footer__bottom">
+    <div>
+      {{- if .Site.Params.footer.showCopyright | default true }}
+        <p class="mcf-footer__copyright">
+          &copy; 2016&ndash;{{ now.Year }} {{ site.Title }}, The University of Queensland
+        </p>
+      {{- end }}
+      {{- if .Site.Params.footer.showThemeAttribution | default true }}
+        <p class="mcf-footer__attribution">
+          {{ $hugo := `<a href="https://gohugo.io/" target="_blank" rel="noopener noreferrer">Hugo</a>` }}
+          {{ $congo := `<a href="https://github.com/jpanther/congo" target="_blank" rel="noopener noreferrer">Congo</a>` }}
+          {{ i18n "footer.powered_by" (dict "Hugo" $hugo "Congo" $congo) | safeHTML }}
+        </p>
+      {{- end }}
+    </div>
+    {{- if .Site.Params.footer.showAppearanceSwitcher | default false }}
+      <div
+        class="mcf-footer__appearance{{ if .Site.Params.footer.showScrollToTop | default true }} me-14{{ end }} cursor-pointer text-sm text-neutral-700 hover:text-primary-600 dark:text-neutral dark:hover:text-primary-400"
+      >
+        <button id="appearance-switcher-0" type="button" aria-label="appearance switcher">
+          <div
+            class="flex h-12 w-12 items-center justify-center dark:hidden"
+            title="{{ i18n "footer.dark_appearance" }}"
+          >
+            {{ partial "icon.html" "moon" }}
+          </div>
+          <div
+            class="hidden h-12 w-12 items-center justify-center dark:flex"
+            title="{{ i18n "footer.light_appearance" }}"
+          >
+            {{ partial "icon.html" "sun" }}
+          </div>
+        </button>
+      </div>
+    {{- end }}
+  </div>
+  {{/* Extend footer - eg. for extra scripts, etc. */}}
+  {{ if templates.Exists "_partials/extend-footer.html" }}
+    {{ partial "extend-footer.html" . }}
+  {{ end }}
+</footer>

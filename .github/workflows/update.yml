@@ -1,0 +1,50 @@
+# Weekly: fetch the group's publications from Scopus (auto/get.doi.R) and open a
+# pull request with any new or updated pages.
+# One-time setup:
+#   - Settings -> Secrets and variables -> Actions: add SCOPUS_TOKEN (an Elsevier API key).
+#   - Settings -> Actions -> General: allow GitHub Actions to create pull requests.
+# Pull requests opened with GITHUB_TOKEN don't trigger other workflows; the site is
+# deployed when the pull request is merged into main.
+name: Update publications
+
+on:
+  schedule:
+    - cron: '0 12 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Install R
+        uses: r-lib/actions/setup-r@v2
+      - name: Install R packages
+        uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          packages: |
+            any::stringi
+            any::httr
+            any::yaml
+      - name: Fetch publications
+        env:
+          SCOPUS_TOKEN: ${{ secrets.SCOPUS_TOKEN }}
+        run: Rscript auto/get.doi.R
+      - name: Create pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: Update publications from Scopus
+          committer: github-actions[bot] <41898099+github-actions[bot]@users.noreply.github.com>
+          author: github-actions[bot] <41898099+github-actions[bot]@users.noreply.github.com>
+          branch: auto/publications
+          delete-branch: true
+          title: Update publications from Scopus
+          body: Automatic weekly update from Scopus (auto/get.doi.R).
+          labels: |
+            auto

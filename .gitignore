@@ -1,0 +1,12 @@
+*~
+*.Rproj
+public/
+.Rhistory
+.Rproj*
+.Rproj.user
+.hugo_build.lock
+cache/*.Rdata
+resources/
+__pycache__/
+*.npz
+.DS_Store

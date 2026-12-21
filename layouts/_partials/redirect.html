@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+{{ if eq hugo.Environment "production" }}
+  <head>
+    <meta http-equiv="refresh" content="0; url='{{ .value }}'" />
+  </head>
+{{ else }}
+  <body>
+    <p>Would be redirected to <a href="{{ .value }}">{{ .value }}</a>.</p>
+  </body>
+{{ end }}
+</html>

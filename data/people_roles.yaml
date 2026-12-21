@@ -1,0 +1,46 @@
+# Role model for the People directory (/people/) and profile pages,
+# under the `cml` key.
+#
+# A person's role is the SECOND entry of their `cml:` list in front matter:
+#
+#   cml:
+#   - people
+#   - phd
+#
+# groups:  sections of the directory, in display order; each lists the roles
+#          it contains (also used to order people inside a section).
+# labels:  singular label shown on cards / profile badges.
+# plurals: sub-heading used when a section contains more than one role.
+# other:   section title for members whose role is missing or not listed.
+#
+# Keep the roles consistent with the `cml` column of the role table in
+# auto/get.doi.R.
+
+cml:
+  groups:
+    - title: Group Leaders
+      roles: [lead]
+    - title: Postdoctoral Researchers
+      roles: [postdoc]
+    - title: PhD Students
+      roles: [phd]
+    - title: Masters and Honours Students
+      roles: [masters, honours]
+    - title: Alumni
+      roles: [alumni-postdoc, alumni-phd, alumni]
+  labels:
+    lead: Group Leader
+    postdoc: Postdoctoral Researcher
+    phd: PhD Student
+    masters: Masters Student
+    honours: Honours Student
+    alumni-postdoc: Former Postdoctoral Researcher
+    alumni-phd: Former PhD Student
+    alumni: Alumni
+  plurals:
+    masters: Masters Students
+    honours: Honours Students
+    alumni-postdoc: Former Postdoctoral Researchers
+    alumni-phd: Former PhD Students
+    alumni: Other Alumni
+  other: Members

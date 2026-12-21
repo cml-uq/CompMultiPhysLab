@@ -1,0 +1,12 @@
+{{- /*
+  Full People directory page (title, intro, grouped cards).
+  Used by the /people/ section page. Intro text: content/people/_index.md.
+*/ -}}
+{{- $intro := .Content -}}
+<header class="mcf-people__header">
+  <h1 class="mt-0 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title | default "People" }}</h1>
+  {{- with $intro }}
+  <div class="mcf-people__intro prose dark:prose-invert">{{ . }}</div>
+  {{- end }}
+</header>
+{{ partial "people/directory.html" . }}

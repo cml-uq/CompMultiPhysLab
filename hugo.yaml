@@ -1,0 +1,110 @@
+baseURL: 'https://cml-uq.github.io/CompMultiPhysLab/'
+theme: congo
+defaultContentLanguage: en
+enableRobotsTXT: true
+pagination.pagerSize: 15
+summaryLength: 0
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+title: "Computational Multiphysics Laboratory"
+description: 'The Computational Multiphysics Laboratory (CML) at The University of Queensland develops advanced computational methods for multiphase, non-Newtonian and particle-laden flows in the energy and resources sector.'
+menus:
+  main:
+    - name: Research
+      pageRef: research
+      weight: 10
+    - name: People
+      pageRef: people
+      weight: 20
+    - name: Publications
+      pageRef: publications
+      weight: 30
+    - name: News
+      pageRef: news
+      weight: 40
+    - name: Join Us
+      pageRef: join
+      weight: 50
+    - name: Contact
+      pageRef: contact
+      weight: 60
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    noClasses: false
+  tableOfContents:
+    startLevel: 2
+    endLevel: 3
+
+params:
+  shortTitle: CML
+  dateFormat: 2 January 2006
+  images:
+    - img/social-card.png
+  author:
+    name: 'Computational Multiphysics Laboratory, The University of Queensland'
+  recentProp: "Params.cml"
+  recentValue:
+    - news
+  colorScheme: cml
+  defaultAppearance: light
+  autoSwitchAppearance: true
+  enableSearch: true
+  enableCodeCopy: true
+  header:
+    layout: basic
+    showTitle: true
+  footer:
+    showCopyright: true
+    showThemeAttribution: false
+    showAppearanceSwitcher: true
+    showScrollToTop: true
+  homepage:
+    layout: custom
+    showRecent: true
+    recentLimit: 5
+  article:
+    showDate: true
+    showDateUpdated: false
+    showAuthor: false
+    showBreadcrumbs: true
+    showDraftLabel: true
+    showEdit: false
+    editURL: 'https://github.com/cml-uq/CompMultiPhysLab/edit/main/content/'
+    editAppendPath: true
+    showHeadingAnchors: true
+    showPagination: true
+    invertPagination: false
+    showReadingTime: false
+    showTableOfContents: true
+    showTaxonomies: false
+    showWordCount: false
+    showComments: false
+  list:
+    showBreadcrumbs: true
+    showSummary: false
+    showTableOfContents: true
+    showTaxonomies: false
+    groupByYear: false
+    paginationWidth: 1
+  sitemap:
+    excludedKinds:
+      - taxonomy
+      - term
+  taxonomy:
+    showTermCount: true
+  fathomAnalytics: {}
+  verification: {}
+
+
+taxonomies:
+  tag: tags
+  cml: cml
+  author: authors
+  keyword: keywords

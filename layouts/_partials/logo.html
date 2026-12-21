@@ -1,0 +1,16 @@
+{{- /*
+  Site logo: inline brand mark (brand/mark.html) with the short name
+  (params.shortTitle) and full site title.
+*/ -}}
+{{- $showTitle := .Site.Params.header.showTitle | default true -}}
+<a class="mcf-brand" href="{{ "" | relLangURL }}" rel="me" title="{{ .Site.Title }}">
+  {{ partial "brand/mark.html" (dict "id" "logo" "class" "mcf-brand__mark") }}
+  <span class="mcf-brand__text">
+    <span class="mcf-brand__abbr">{{ .Site.Params.shortTitle }}</span>
+    {{- if $showTitle }}
+      <span class="mcf-brand__name">{{ .Site.Title | markdownify | emojify }}</span>
+    {{- else }}
+      <span class="mcf-sr-only">{{ .Site.Title }}</span>
+    {{- end }}
+  </span>
+</a>

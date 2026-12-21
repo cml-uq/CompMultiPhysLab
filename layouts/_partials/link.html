@@ -1,0 +1,13 @@
+{{- /*
+  URL for an href/src written in content or front matter.
+  Site-internal paths ("/join/", "img/x.png") get the baseURL path prefix, so links
+  keep working when the site is served from a sub-path (GitHub Pages project site).
+  External URLs, mailto:, tel: and #fragments are returned unchanged.
+  Usage: href="{{ partial "link.html" .url }}"
+*/ -}}
+{{- $u := string . -}}
+{{- if or (findRE `^[a-zA-Z][a-zA-Z0-9+.-]*:` $u) (hasPrefix $u "//") (hasPrefix $u "#") (eq $u "") -}}
+{{- else -}}
+{{-   $u = strings.TrimPrefix "/" $u | relURL -}}
+{{- end -}}
+{{- return $u -}}
