@@ -63,7 +63,7 @@ The group's modelling also supports other energy processes, including multiphase
 
 Many industrial and biological fluids do not have a constant viscosity. We have developed lattice Boltzmann models for **generalised-Newtonian and viscoplastic fluids**, including regularised yield-stress formulations that avoid the numerical difficulties of infinite viscosity at zero strain rate. These have been applied to hydraulic fracturing fluids carrying proppant and to transient blood flow in arterial geometries using the Kuang-Luo model.
 
-Combining rheology with interfaces, we recently developed and validated a three-dimensional phase-field LBM for **Herschel-Bulkley fluids** interacting with a Newtonian fluid, validated against analytical solutions including capillary rise and demonstrated in a microfluidic junction. Group members have also used conventional CFD to study complex working fluids such as phase-change ice slurries in heat exchangers and magnetorheological plastomers in dampers.
+Combining rheology with interfaces, we recently developed and validated a three-dimensional phase-field LBM for **Herschel-Bulkley fluids** interacting with a Newtonian fluid, validated against analytical solutions including capillary rise and demonstrated in a microfluidic junction. PhD student [Euan Turner](/people/e-turner/) is extending this work to **viscoelastic flows**. Group members have also used conventional CFD to study complex working fluids such as phase-change ice slurries in heat exchangers and magnetorheological plastomers in dampers.
 
 {{< pubs "10.1016/j.camwa.2024.10.035" "10.1002/cnm.3456" "10.2118/182458-ms" "10.1080/01457632.2018.1428989" "10.1016/j.jmmm.2021.168930" >}}
 

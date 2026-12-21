@@ -6,6 +6,7 @@ cml:
 - phd
 orcid: 0009-0002-0888-1351
 interests:
+- Viscoelastic flows (PhD topic)
 - Wave propagation in fractured media
 - Rock mechanics
 ---
