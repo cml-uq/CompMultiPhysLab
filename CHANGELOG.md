@@ -3,6 +3,7 @@
 ## 2026-12-21: Fewer student enquiries, two new research themes
 
 - **Opportunities** (was Join Us): lists advertised positions only, says unadvertised enquiries can't be answered, and links to UQ's PhD and scholarship pages. The email checklist, the "we welcome enquiries" lines and the student invitations on the homepage, Contact and Research pages are gone. The homepage's closing panel is now about research collaboration.
+- **Research**: themes reordered (multiphase, electrochemical, particle-laden, hydrogen, non-Newtonian, porous/fractured, compressible, heat transfer, HPC) on the Research page and homepage. The electrochemical section has two figures from Paraskevas et al. (2026, Journal of Power Sources, CC BY 4.0), credited in the captions.
 - **Research**: new themes "Compressible multiphase and shock-driven flows" (histotripsy, droplet-shock interaction for alternative fuels) and "Electrochemical cell modelling" (gas diffusion layers), on the Research page, the homepage cards and T. Mitchell's profile.
 
 ## 2026-12-21: Recent publications, homepage stats removed

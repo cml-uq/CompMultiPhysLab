@@ -57,34 +57,34 @@ home:
       anchor: multiphase-flows
       icon: droplet
       blurb: Phase-field lattice Boltzmann models of liquid–gas flows, including bubbles, droplets, Taylor bubbles and wetting in complex geometries.
-    - title: Compressible multiphase and shock-driven flows
-      anchor: compressible-multiphase
-      icon: shock
-      blurb: Shock interaction with bubbles and droplets, from bubble collapse in histotripsy treatments to droplet break-up in high-speed flows of alternative fuels.
-    - title: Non-Newtonian and complex fluids
-      anchor: non-newtonian
-      icon: viscous
-      blurb: Capturing non-Newtonian rheology in simulations, from hydraulic fracturing fluids to blood flow in arterial geometries.
-    - title: Particle-laden flows and suspensions
-      anchor: particle-suspensions
-      icon: particles
-      blurb: Coupled lattice Boltzmann and discrete element modelling of suspensions, proppant and micro-particle transport, clogging and segregation.
-    - title: Flow in porous and fractured media
-      anchor: porous-fractured-media
-      icon: porous
-      blurb: Flow through realistic complex geometries, including synthetic rough fractures and micro-CT images of porous rock.
-    - title: Heat transfer and thermocapillary flows
-      anchor: heat-transfer
-      icon: heat
-      blurb: Heat transfer in particle suspensions and nanofluids, and thermocapillary flows driven by surface-tension gradients.
-    - title: Clean hydrogen and energy processes
-      anchor: hydrogen-energy
-      icon: hydrogen
-      blurb: Hydrodynamics of molten-media bubble columns for low-emission hydrogen production through methane pyrolysis.
     - title: Electrochemical cell modelling
       anchor: electrochemical-cells
       icon: cell
       blurb: Pore-scale simulation of liquid and gas transport in the gas diffusion layers of electrolysers, fuel cells and CO2-reduction cells, built from micro-CT images.
+    - title: Particle-laden flows and suspensions
+      anchor: particle-suspensions
+      icon: particles
+      blurb: Coupled lattice Boltzmann and discrete element modelling of suspensions, proppant and micro-particle transport, clogging and segregation.
+    - title: Clean hydrogen and energy processes
+      anchor: hydrogen-energy
+      icon: hydrogen
+      blurb: Hydrodynamics of molten-media bubble columns for low-emission hydrogen production through methane pyrolysis.
+    - title: Non-Newtonian and complex fluids
+      anchor: non-newtonian
+      icon: viscous
+      blurb: Capturing non-Newtonian rheology in simulations, from hydraulic fracturing fluids to blood flow in arterial geometries.
+    - title: Flow in porous and fractured media
+      anchor: porous-fractured-media
+      icon: porous
+      blurb: Flow through realistic complex geometries, including synthetic rough fractures and micro-CT images of porous rock.
+    - title: Compressible multiphase and shock-driven flows
+      anchor: compressible-multiphase
+      icon: shock
+      blurb: Shock interaction with bubbles and droplets, from bubble collapse in histotripsy treatments to droplet break-up in high-speed flows of alternative fuels.
+    - title: Heat transfer and thermocapillary flows
+      anchor: heat-transfer
+      icon: heat
+      blurb: Heat transfer in particle suspensions and nanofluids, and thermocapillary flows driven by surface-tension gradients.
     - title: High-performance computational methods
       anchor: hpc-methods
       icon: gpu
