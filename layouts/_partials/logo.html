@@ -4,7 +4,7 @@
 */ -}}
 {{- $showTitle := .Site.Params.header.showTitle | default true -}}
 <a class="mcf-brand" href="{{ "" | relLangURL }}" rel="me" title="{{ .Site.Title }}">
-  {{ partial "brand/mark.html" (dict "id" "logo" "class" "mcf-brand__mark") }}
+  {{ partial "brand/mark.html" (dict "class" "mcf-brand__mark" "size" 56) }}
   <span class="mcf-brand__text">
     <span class="mcf-brand__abbr">{{ .Site.Params.shortTitle }}</span>
     {{- if $showTitle }}

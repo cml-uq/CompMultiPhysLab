@@ -42,7 +42,6 @@
   {{- /* ---------- Hero ---------- */ -}}
   {{- with $home.hero }}
   <section class="mcf-hero" aria-labelledby="mcf-hero-title">
-    {{ partial "home/hero-art.html" . }}
     <div class="mcf-hero-body">
       {{- with .eyebrow }}
       <p class="mcf-eyebrow">
@@ -55,6 +54,7 @@
       {{- with .summary }}<p class="mcf-hero-summary">{{ . | markdownify }}</p>{{ end }}
       {{ partial "home/buttons.html" .buttons }}
     </div>
+    {{ partial "home/hero-art.html" . }}
   </section>
   {{- end }}
 

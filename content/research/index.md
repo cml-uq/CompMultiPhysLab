@@ -15,7 +15,7 @@ We develop and apply high-fidelity computational methods to understand complex f
 Much of our work is built on the **lattice Boltzmann method** (LBM), which we extend with phase-field models for interfaces, non-Newtonian rheology, thermal coupling and fully resolved particles via the discrete element method (DEM). Models are verified against analytical solutions and validated against experiments, then used to answer engineering questions and to build simpler closure relations and surrogate models that can be used at larger scales. The themes below are described in terms of what our [published work](/publications/) actually covers; each lists a few representative papers.
 
 {{< figure src="bubbles-annular-pipe.png" alt="Rendering of gas bubbles rising along the outside of a tube inside a larger pipe, with the surrounding liquid coloured by strain rate" caption="Simulation of gas bubbles rising along an annular pipe; colours show strain-rate and velocity magnitude." >}}
-{{< todo >}}TODO: confirm or improve this caption (image taken from the methane pyrolysis PhD advert, content/news/phd-project-pyrolysis/).{{< /todo >}}
+{{< todo >}}TODO: confirm or improve this caption.{{< /todo >}}
 
 ## Multiphase and interfacial flows {#multiphase-flows}
 
@@ -63,7 +63,7 @@ We have also developed lattice Boltzmann techniques for **conjugate heat transfe
 
 ## Clean hydrogen and energy processes {#hydrogen-energy}
 
-**Methane pyrolysis** in molten media bubble columns can produce hydrogen without direct carbon dioxide emissions. Our recent study used CFD to examine how gas injection rate and the properties of the gas and molten medium (iron, aluminium and a bromide salt mixture) affect bubble size and flow regime, as a step towards reactor design guidelines. A related [PhD project](/news/phd-project-pyrolysis/) targets modelling of the coupled hydrodynamics and chemical kinetics of these reactors to support large-scale reactor design.
+**Methane pyrolysis** in molten media bubble columns can produce hydrogen without direct carbon dioxide emissions. Our recent study used CFD to examine how gas injection rate and the properties of the gas and molten medium (iron, aluminium and a bromide salt mixture) affect bubble size and flow regime, as a step towards reactor design guidelines.
 
 The group's modelling also supports other energy processes, including multiphase flow in coal seam gas wells and the optical and thermal performance of nanofluid-based concentrated photovoltaic-thermal solar collectors.
 
@@ -82,6 +82,12 @@ Methods research includes the stability of collision operators and lattice discr
 ## Software: TCLB
 
 Much of the group's work uses **[TCLB](https://tclb.io)**, an open-source, GPU-accelerated lattice Boltzmann solver that the group develops and uses. TCLB supports multi-GPU computation with MPI, coupling to discrete element solvers such as LIGGGHTS and ESyS-Particle, and adjoint-based optimisation. The source code is available on [GitHub](https://github.com/CFD-GO/TCLB).
+
+We are adding **adaptive mesh refinement** (AMR) to TCLB with the [AMReX](https://amrex-codes.github.io/amrex/) framework, so that the grid is refined only where it is needed, such as around moving interfaces. The videos below show the phase-field lattice Boltzmann model running with AMR: a falling droplet, and a Rayleigh-Taylor instability at density and viscosity ratios of 3 and a Reynolds number of 3000. More simulations are on our [YouTube channel](https://www.youtube.com/@cfd_sims).
+
+{{< youtube id="H0ltflO6xEs" title="Droplet fall: adaptive mesh refinement with the phase-field LBM" >}}
+
+{{< youtube id="6gdigu6QiQw" title="Rayleigh-Taylor instability: phase-field LBM with AMR" >}}
 
 ## Collaborate with us
 

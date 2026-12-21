@@ -22,15 +22,9 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
-    },
-    {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
     }
   ],
-  "theme_color": "#51247a",
+  "theme_color": "#51247A",
   "background_color": "#ffffff",
   "display": "standalone"
 }

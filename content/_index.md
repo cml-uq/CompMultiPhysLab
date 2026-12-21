@@ -51,14 +51,14 @@ home:
     title: About the group
     # Image: an asset path (themes/*/assets/...) or a page resource given as
     # "<page path>/<file name>".
-    image: posts/phd-project-pyrolysis/methane-pyrolysis.png
+    image: research/bubbles-annular-pipe.png
     # Optional crop steps (Hugo image Crop specs, applied in order). These trim
     # the colour-bar legends from the render to give a wide banner.
     image_crop:
     - 1740x515 Bottom
     - 1740x395 Top
     image_alt: Simulation visualisation of bubbles along a cylindrical conduit, with the surrounding flow coloured by strain magnitude.
-    # TODO: confirm caption - image comes from the methane pyrolysis PhD advert.
+    # TODO: confirm caption.
     caption: Simulation of gas bubbles rising along an annular pipe.
     caption_link: /research/#multiphase-flows
     caption_link_label: Multiphase research

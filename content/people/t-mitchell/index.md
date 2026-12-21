@@ -24,5 +24,9 @@ Some examples of my previous work using the phase field lattice Boltzmann method
 {{< youtube dX084_Vzo0A >}}
 {{< youtube qrlf8OX2IUY >}}
 
+Recent work adds adaptive mesh refinement to TCLB with AMReX (more on [YouTube](https://www.youtube.com/@cfd_sims)):
+{{< youtube H0ltflO6xEs >}}
+{{< youtube 6gdigu6QiQw >}}
+
 ## Publications
 {{< publist >}}
