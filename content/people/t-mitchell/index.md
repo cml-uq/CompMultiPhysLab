@@ -13,6 +13,8 @@ interests:
 - Thermocapillary flows
 - Porous and fractured media flow
 - Molten-salt reactors for hydrogen production
+- Compressible multiphase flow (bubble-shock and droplet-shock interaction)
+- Electrochemical cell modelling
 ---
 
 {{< todo >}}TODO: add email/uqprofile/scholar links if wanted{{< /todo >}}

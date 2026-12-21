@@ -26,7 +26,7 @@ menus:
     - name: News
       pageRef: news
       weight: 40
-    - name: Join Us
+    - name: Opportunities
       pageRef: join
       weight: 50
     - name: Contact

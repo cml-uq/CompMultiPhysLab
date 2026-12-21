@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-21: Fewer student enquiries, two new research themes
+
+- **Opportunities** (was Join Us): lists advertised positions only, says unadvertised enquiries can't be answered, and links to UQ's PhD and scholarship pages. The email checklist, the "we welcome enquiries" lines and the student invitations on the homepage, Contact and Research pages are gone. The homepage's closing panel is now about research collaboration.
+- **Research**: new themes "Compressible multiphase and shock-driven flows" (histotripsy, droplet-shock interaction for alternative fuels) and "Electrochemical cell modelling" (gas diffusion layers), on the Research page, the homepage cards and T. Mitchell's profile.
+
 ## 2026-12-21: Recent publications, homepage stats removed
 
 - **Publications**: added six papers from late 2025 to December 2026 (Surfaces and Interfaces, Physics of Fluids, Computers and Geotechnics, Journal of Power Sources, two AFMC 2026 papers). They were missing because the old repository's weekly Scopus workflow never ran: there are no GitHub Actions runs on CFD-GO/sites, and the last manual update was on 15 July 2025.

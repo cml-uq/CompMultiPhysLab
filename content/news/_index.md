@@ -4,4 +4,4 @@ description: News from the Computational Multiphysics Laboratory at The Universi
 showTableOfContents: false
 ---
 
-New publications, opportunities and other updates from the group. For a complete list of our papers, see [Publications](/publications/); for open positions, see [Join Us](/join/).
+New publications, opportunities and other updates from the group. For a complete list of our papers, see [Publications](/publications/); for advertised positions, see [Opportunities](/join/).

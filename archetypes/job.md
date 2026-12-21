@@ -15,4 +15,4 @@ draft: true                  # delete this line when ready to publish
 
 <!-- Who should apply and the skills that help. -->
 
-<!-- How to apply: Contact t.mitchell@uq.edu.au with a CV and transcripts. See /join/ for what to include. -->
+<!-- How to apply: say exactly what to send, to whom and by when (e.g. CV, transcripts and a short statement to t.mitchell@uq.edu.au). This advert is the only place application instructions appear. -->

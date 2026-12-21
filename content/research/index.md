@@ -1,6 +1,6 @@
 ---
 title: Research
-description: Research themes of the Computational Multiphysics Laboratory at The University of Queensland - multiphase, non-Newtonian and particle-laden flows, porous and fractured media, heat transfer, clean hydrogen and high-performance computational methods.
+description: Research themes of the Computational Multiphysics Laboratory at The University of Queensland - multiphase, compressible, non-Newtonian and particle-laden flows, porous and fractured media, heat transfer, clean hydrogen, electrochemical cells and high-performance computational methods.
 summary: High-fidelity computational modelling of complex fluid systems for the energy and resources sector.
 showDate: false
 showPagination: false
@@ -26,6 +26,15 @@ These models have been applied extensively to **Taylor bubbles** (the long bubbl
 {{< youtube id="IV6s0hPAKLk" title="Annular Taylor bubble dynamics" >}}
 
 {{< pubs "10.1103/PhysRevE.96.053301" "10.1016/j.ijmultiphaseflow.2018.05.004" "10.1016/j.camwa.2019.08.018" "10.1063/5.0011456" "10.1016/j.ijmultiphaseflow.2023.104626" >}}
+
+## Compressible multiphase and shock-driven flows {#compressible-multiphase}
+
+When a shock wave passes over a bubble or droplet, compressibility, large density contrasts and surface tension all matter at once. We model these **shock-interface interactions** to understand two applications.
+
+- **Histotripsy** is a non-invasive therapy that uses focused ultrasound pulses to form and collapse clouds of cavitation bubbles that break down targeted tissue. Simulating bubble-shock interaction helps explain how bubble dynamics control the treatment.
+- **Alternative fuels** are injected and burnt in high-speed flows. We study how droplets deform and break up when struck by shocks, which sets how a fuel atomises and mixes.
+
+{{< todo >}}TODO: add representative papers, a figure or video, and the methods used (e.g. solver, collaborators) once available.{{< /todo >}}
 
 ## Non-Newtonian and complex fluids {#non-newtonian}
 
@@ -71,6 +80,14 @@ The group's modelling also supports other energy processes, including multiphase
 
 {{< pubs "10.1063/5.0227299" "10.15530/ap-urtec-2019-198239" "10.1016/j.renene.2024.120735" "10.1016/j.applthermaleng.2023.121944" >}}
 
+## Electrochemical cell modelling {#electrochemical-cells}
+
+Electrolysers, fuel cells and CO<sub>2</sub>-reduction cells rely on porous **gas diffusion layers** (GDLs) that must carry gas to the catalyst while removing liquid. Too much liquid floods the layer and degrades performance. We use the phase-field lattice Boltzmann method to simulate two-phase flow directly in GDL geometries reconstructed from **micro-CT images**.
+
+Our recent work determined the representative elementary area of GDLs: how large a sample must be before simulated transport properties stop depending on sample size, and how this differs between properties. We have also benchmarked capillary entry pressures in voxelised pores against analytical solutions, so that predicted capillary pressure-saturation curves can be trusted.
+
+{{< pubs "10.1016/j.jpowsour.2026.242074" "10.26021/16952" >}}
+
 ## High-performance computational methods {#hpc-methods}
 
 Resolving interfaces, particles and rough geometries in three dimensions requires very large simulations, and parametric or statistical studies require many of them. Our lattice Boltzmann work is designed for **GPU clusters**: studies of particle migration and clogging each involved around a hundred coupled LBM-DEM simulations, and fracture permeability models were built from thousands of GPU flow simulations.
@@ -91,6 +108,6 @@ We are adding **adaptive mesh refinement** (AMR) to TCLB with the [AMReX](https:
 
 ## Collaborate with us
 
-{{< cta title="Working on a complex fluids problem?" button="Contact us" href="/contact/" button2="Join the group" href2="/join/" >}}
-We welcome collaboration with industry, government and academic partners on problems involving multiphase, non-Newtonian or particle-laden flows, porous and fractured media, heat transfer and high-performance simulation. Prospective students interested in these topics are encouraged to get in touch.
+{{< cta title="Working on a complex fluids problem?" button="Contact us" href="/contact/" >}}
+We welcome collaboration with industry, government and academic partners on problems involving multiphase, compressible, non-Newtonian or particle-laden flows, porous and fractured media, heat transfer, electrochemical devices and high-performance simulation.
 {{< /cta >}}

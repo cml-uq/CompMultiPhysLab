@@ -35,10 +35,8 @@
     {{- with .Inner -}}
       {{ . | markdownify }}
     {{- else -}}
-      {{- if $jobs -}}
-        Don't see a project that fits? We still welcome enquiries from motivated students and researchers.
-      {{- else -}}
-        There are no advertised positions at the moment, but we still welcome enquiries from motivated students and researchers.
+      {{- if not $jobs -}}
+        There are no advertised positions at the moment.
       {{- end -}}
     {{- end -}}
   </p>

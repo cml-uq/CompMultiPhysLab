@@ -1,6 +1,6 @@
 ---
 title: Contact
-description: How to get in touch with the Computational Multiphysics Laboratory (CML) at The University of Queensland, for prospective students, industry collaborators and media.
+description: How to contact the Computational Multiphysics Laboratory (CML) at The University of Queensland about research collaboration.
 summary: Get in touch with the Computational Multiphysics Laboratory.
 showDate: false
 showPagination: false
@@ -9,14 +9,14 @@ showTableOfContents: false
 ---
 
 {{< lead >}}
-We are always happy to hear from prospective students, researchers and partners interested in the modelling of complex fluids.
+We welcome enquiries about research collaboration from industry, government and academic partners.
 {{< /lead >}}
 
 {{< cards >}}
 {{< card title="Email" icon="email" >}}
 [t.mitchell@uq.edu.au](mailto:t.mitchell@uq.edu.au)
 
-The best first point of contact for all enquiries.
+For collaboration and media enquiries.
 {{< /card >}}
 {{< card title="Location" icon="globe" >}}
 School of Mechanical and Mining Engineering<br>
@@ -39,9 +39,6 @@ The group was founded in 2016 and is led by:
 ## How to reach us
 
 {{< cards >}}
-{{< card title="Prospective students" icon="lightbulb" >}}
-Interested in a PhD, masters, honours or visiting position? Read [Join Us](/join/) for current opportunities and what to include in your email, then contact us at [t.mitchell@uq.edu.au](mailto:t.mitchell@uq.edu.au).
-{{< /card >}}
 {{< card title="Industry and research collaboration" icon="comment" >}}
 We work with industry, government and academic partners on modelling challenges in the energy and resources sector. Send a short description of the problem and what you hope to achieve; see our [research themes](/research/) for the areas we cover.
 {{< /card >}}
@@ -49,6 +46,8 @@ We work with industry, government and academic partners on modelling challenges 
 For comment on our research, email the group with the topic, the outlet and your deadline, and we will respond as quickly as we can.
 {{< /card >}}
 {{< /cards >}}
+
+Positions in the group are advertised on [Opportunities](/join/) when available; we are not able to respond to enquiries about positions that are not advertised.
 
 ## Links
 

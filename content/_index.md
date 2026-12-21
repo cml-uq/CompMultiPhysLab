@@ -25,8 +25,8 @@ home:
     - label: Our research
       url: /research/
       style: primary
-    - label: Join us
-      url: /join/
+    - label: Publications
+      url: /publications/
       style: secondary
 
   about:
@@ -57,6 +57,10 @@ home:
       anchor: multiphase-flows
       icon: droplet
       blurb: Phase-field lattice Boltzmann models of liquid–gas flows, including bubbles, droplets, Taylor bubbles and wetting in complex geometries.
+    - title: Compressible multiphase and shock-driven flows
+      anchor: compressible-multiphase
+      icon: shock
+      blurb: Shock interaction with bubbles and droplets, from bubble collapse in histotripsy treatments to droplet break-up in high-speed flows of alternative fuels.
     - title: Non-Newtonian and complex fluids
       anchor: non-newtonian
       icon: viscous
@@ -77,10 +81,13 @@ home:
       anchor: hydrogen-energy
       icon: hydrogen
       blurb: Hydrodynamics of molten-media bubble columns for low-emission hydrogen production through methane pyrolysis.
+    - title: Electrochemical cell modelling
+      anchor: electrochemical-cells
+      icon: cell
+      blurb: Pore-scale simulation of liquid and gas transport in the gas diffusion layers of electrolysers, fuel cells and CO2-reduction cells, built from micro-CT images.
     - title: High-performance computational methods
       anchor: hpc-methods
       icon: gpu
-      wide: true
       blurb: GPU-accelerated lattice Boltzmann simulation with TCLB, an open-source MPI+CUDA code co-developed at UQ and Warsaw University of Technology.
       links:
       - label: tclb.io
@@ -100,17 +107,17 @@ home:
     more_url: /publications/
 
   cta:
-    title: Join the group
+    title: Research collaboration
     text: >-
-      Interested in a PhD, a postdoctoral position or a research collaboration in
-      computational fluid dynamics? We would love to hear from you.
+      We work with industry, government and academic partners on modelling
+      problems in the chemical, energy, resources and biomedical sectors.
     buttons:
+    - label: Contact
+      url: /contact/
+      style: primary
     - label: Opportunities
       url: /join/
-      style: primary
-    - label: Get in touch
-      url: /contact/
       style: secondary
 ---
 
-The Computational Multiphysics Laboratory (CML), formerly the Modelling Complex Fluids (MCF) group, was founded in 2016 by [A/Prof Christopher Leonardi](people/c-leonardi) and [Dr Travis Mitchell](people/t-mitchell) to bring together a team of researchers interested in the study of complex fluid systems in the energy and resources sector. The group has significant experience in the computational modelling of multiphase systems and has developed advanced capability in capturing non-Newtonian effects, particle suspensions, realistic complex geometries (synthetic rough fractures and microCT porous media), heat transfer, and bubble/droplet dynamics. As a team, we seek to contribute to the development of innovative solutions that drive progress in the chemical, energy, and resource industries.
+The Computational Multiphysics Laboratory (CML), formerly the Modelling Complex Fluids (MCF) group, was founded in 2016 by [A/Prof Christopher Leonardi](people/c-leonardi) and [Dr Travis Mitchell](people/t-mitchell) to bring together a team of researchers interested in the study of complex fluid systems in the energy and resources sector. The group has significant experience in the computational modelling of multiphase systems and has developed advanced capability in capturing non-Newtonian effects, particle suspensions, realistic complex geometries (synthetic rough fractures and microCT porous media), heat transfer, bubble/droplet dynamics, shock-driven compressible multiphase flows and transport in electrochemical devices. As a team, we seek to contribute to the development of innovative solutions that drive progress in the chemical, energy, and resource industries.

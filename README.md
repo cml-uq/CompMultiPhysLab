@@ -39,7 +39,7 @@ One-time setup of the GitHub repository:
 |---|---|
 | Site settings, menu | `hugo.yaml` |
 | Homepage text, research cards | `home:` block in `content/_index.md` |
-| Research, Contact, Join Us pages | `content/{research,contact,join}/index.md` |
+| Research, Contact, Opportunities pages | `content/{research,contact,join}/index.md` |
 | People | `content/people/<person-id>/index.md` |
 | Publications | `content/doi/<DOI>.md` (mostly generated, see below) |
 | News (and job adverts) | `content/news/<slug>/index.md` |
