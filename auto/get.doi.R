@@ -35,7 +35,7 @@ id,                      scopus_id,                  orcid,             cml
 "R Reisabadi",           "36731631700",              NA,                    alumni-postdoc
 "A Roslin",              "56786451900",              NA,                    alumni-postdoc
 "B Hill",                "57215223391",              NA,                    alumni-phd
-"S Brennand",            "57225237474,57104770100",  "0000-0003-4121-0218", alumni-phd
+"S Brennand",            NA,                         "0000-0003-4121-0218", alumni-phd
 "J McCullough",          "57611788200,57192239242",  NA,                    alumni-phd
 "D Wang",                "57200546044",              "0000-0002-2804-4369", alumni-phd
 '))

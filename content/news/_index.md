@@ -5,3 +5,5 @@ showTableOfContents: false
 ---
 
 New publications, opportunities and other updates from the group. For a complete list of our papers, see [Publications](/publications/); for advertised positions, see [Opportunities](/join/).
+
+## Latest news

@@ -4,12 +4,7 @@ title: S Brennand
 cml:
 - people
 - alumni-phd
-scopus:
-- '57225237474'
-- '57104770100'
 orcid: 0000-0003-4121-0218
 ---
 
-{{< todo >}}TODO: full name, photo (thumbnail.jpg in this folder), short bio, email/links; the Scopus profile(s) in this file list only geodesy/earthquake papers (2015-2020) and no group papers - check the Scopus IDs before deriving research interests{{< /todo >}}
-
-{{< publist >}}
+{{< todo >}}TODO: full name, photo (thumbnail.jpg in this folder), short bio, email/links; Scopus ID - the two listed previously returned only geodesy/earthquake papers and were removed. Once the right ID is known, add it here and in auto/get.doi.R and restore the "## Publications" heading and publist shortcode{{< /todo >}}
