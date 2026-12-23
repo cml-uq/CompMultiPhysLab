@@ -6,6 +6,7 @@ cml:
 - postdoc
 scopus: '57305346800'
 orcid: 0000-0002-3154-1083
+uqprofile: https://about.uq.edu.au/experts/51848
 interests:
 - Phase-field lattice Boltzmann methods
 - Wetting and droplet dynamics

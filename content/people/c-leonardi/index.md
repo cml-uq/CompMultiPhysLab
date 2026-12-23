@@ -7,6 +7,7 @@ cml:
 - lead
 scopus: '25646377900'
 orcid: 0000-0001-8596-9125
+uqprofile: https://about.uq.edu.au/experts/2881
 feature: thumbnail.jpeg
 interests:
 - Lattice Boltzmann methods
@@ -18,7 +19,7 @@ interests:
 - Mine ventilation
 ---
 
-{{< todo >}}TODO: Chris to review/expand bio (and add email/uqprofile/scholar links if wanted){{< /todo >}}
+{{< todo >}}TODO: Chris to review/expand bio (and add email/scholar links if wanted){{< /todo >}}
 
 Associate Professor Christopher Leonardi co-founded the Computational Multiphysics Laboratory (CML), originally the Modelling Complex Fluids (MCF) group, at The University of Queensland in 2016 with [Dr Travis Mitchell](/people/t-mitchell/).
 

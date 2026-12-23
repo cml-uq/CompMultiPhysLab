@@ -5,6 +5,7 @@ cml:
 - people
 - postdoc
 orcid: 0000-0002-2988-6824
+uqprofile: https://about.uq.edu.au/experts/53247
 interests:
 - Cardiovascular biomechanics and heart failure modelling
 - Heat transfer
